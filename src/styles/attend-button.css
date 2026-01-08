@@ -1,0 +1,38 @@
+.attend-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -28px;
+    /* Pulled up to overlap carousel slightly or sit right below */
+    position: relative;
+    z-index: 10;
+}
+
+.attend-btn {
+    background: var(--accent-gradient);
+    color: white;
+    padding: 16px 32px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    box-shadow: 0 10px 20px rgba(255, 0, 204, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.attend-btn:active {
+    transform: scale(0.95);
+}
+
+.attend-btn.active {
+    background: #2ecc71;
+    /* Success green */
+    box-shadow: 0 10px 20px rgba(46, 204, 113, 0.3);
+    cursor: default;
+}
+
+.attend-btn .icon {
+    font-size: 1.4rem;
+}
